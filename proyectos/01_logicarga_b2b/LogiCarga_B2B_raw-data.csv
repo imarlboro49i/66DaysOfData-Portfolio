@@ -1,0 +1,25 @@
+guia,transportista,zona_destino,estado,dias_prometidos,dias_reales,costo_flete,valor_pedido
+G-501,TransRapido,Norte,Entregado,2,2,USD 45.00,1200
+G-502,CargoSur,Sur,entregado,3,5,60.00,2400
+G-503,trans rapido,Centro,Entregado,1,1,USD 30.00,850
+G-504,AndesExpress,Norte,Entregado,2,4,55.00,3100
+G-505,CARGOSUR,Oeste,En Transito,4,N/A,75.00,1900
+G-506,Trans-Rapido,Sur,Entregado,3,3,48.00,1500
+G-507,AndesExpress,Centro,Entregado,1,3,35.00,2200
+G-508,CargoSur,Norte,Entregado,2,4,58.00,1750
+G-509,TransRapido,Oeste,Entregado,4,3,70.00,4100
+G-510,AndesExpress,Sur,Cancelado,3,,50.00,1600
+G-511,CargoSur,Centro,Entregado,1,2,32.00,980
+G-512,TransRapido,Norte,Entregado,2,2,USD 45.00,2600
+G-513,AndesExpress,Oeste,Entregado,4,7,80.00,5200
+G-514,trans rapido,Centro,Entregado,1,1,30.00,1100
+G-515,CargoSur,Sur,Entregado,3,999,60.00,2100
+G-516,AndesExpress,Norte,Entregado,2,4,55.00,2900
+G-517,TransRapido,Sur,Entregado,3,4,48.00,1350
+G-518,CARGOSUR,Oeste,Entregado,4,6,75.00,3300
+G-519,AndesExpress,Centro,En Transito,1,N/A,35.00,1400
+G-520,TransRapido,Oeste,Entregado,4,4,70.00,3800
+G-521,CargoSur,Norte,Entregado,2,3,58.00,1950
+G-522,AndesExpress,Sur,Entregado,3,6,52.00,2700
+G-523,Trans-Rapido,Centro,Entregado,1,1,30.00,920
+G-524,CargoSur,Oeste,Entregado,4,5,75.00,2800
