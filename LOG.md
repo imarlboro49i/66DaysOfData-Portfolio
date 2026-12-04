@@ -2,6 +2,11 @@
 
 Registro conciso de ejecución diaria, entregables técnicos y hallazgos de negocio.
 
+### Día 02 — Viernes, 4 de diciembre de 2026
+* **Python:** Avancé en *Fundamentos de Python 1* practicando variables, tipos de datos y operaciones básicas.
+* **SQL & Negocio:** Construí la consulta `02_logicarga_impacto_financiero.sql` usando CTEs para cuantificar el flete total y el flete en riesgo (USD) sobre los 20 envíos válidos de *LogiCarga B2B*.
+* **Visualización:** Exporté los resultados limpios a Google Sheets y generé los gráficos comparativos de cumplimiento SLA y exposición financiera por transportista.
+* **Portafolio:** Documenté el caso completo de *LogiCarga B2B* en `README.md` dejando listo el Proyecto 01 en GitHub.
 ---
 
 ### Día 01 — Jueves, 3 de diciembre de 2026
