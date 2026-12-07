@@ -2,6 +2,13 @@
 
 Registro conciso de ejecución diaria, entregables técnicos y hallazgos de negocio.
 
+### Día 04 — Lunes, 7 de diciembre de 2026
+* **Python (*Fundamentos de Python 1*):** Continuación del módulo en Cisco Networking Academy con práctica activa en entorno local.
+* **Proyecto 02 (*Dirty Cafe Sales* — SQLite / DBeaver):**
+  * Configuración de carpeta `proyectos/02_dirty_cafe_sales/` e importación del dataset crudo (`10,000` registros) preservando todas las columnas como texto (`VARCHAR`/`NVARCHAR`) para evitar la pérdida de valores anómalos (`ERROR`, `UNKNOWN`).
+  * Ejecución y documentación completa del script `01_dirty_cafe_auditoria.sql`: validación de unicidad de `Transaction ID`, auditoría de anomalías en variables categóricas y numéricas, verificación de consistencia aritmética ($0$ discrepancias en registros completos), clasificación de filas rescatables matemáticamente y extracción de la tabla maestra de precios únicos vs. compartidos.
+* **Próximo paso:** Construir el pipeline de transformación e imputación en `02_dirty_cafe_limpieza.sql`.
+---
 ### Día 02 — Viernes, 4 de diciembre de 2026
 * **Python:** Avancé en *Fundamentos de Python 1* practicando variables, tipos de datos y operaciones básicas.
 * **SQL & Negocio:** Construí la consulta `02_logicarga_impacto_financiero.sql` usando CTEs para cuantificar el flete total y el flete en riesgo (USD) sobre los 20 envíos válidos de *LogiCarga B2B*.
