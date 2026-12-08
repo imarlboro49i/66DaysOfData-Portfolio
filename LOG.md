@@ -2,6 +2,14 @@
 
 Registro conciso de ejecución diaria, entregables técnicos y hallazgos de negocio.
 
+### Día 05 — Martes, 8 de diciembre de 2026
+* **Python (*Fundamentos de Python 1*):** Avance en los ejercicios prácticos de sintaxis, tipos de datos y lógica básica dentro del entorno local.
+* **Proyecto 02 (*Dirty Cafe Sales* — SQLite / DBeaver):**
+  * Creación, ejecución y documentación del pipeline de transformación `02_dirty_cafe_limpieza.sql` mediante CTEs encadenados para generar la tabla analítica `clean_cafe_sales` (`10,000` registros).
+  * Recuperación matemática y por reglas de negocio del **99.94 %** de los precios unitarios (`9,994` válidos), **99.77 %** de las cantidades e ingresos (`9,977` registros completos) y **95.20 %** de los nombres de producto (`9,520` identificados; `480` preservados como `Unknown` por precio compartido sin sesgar la muestra).
+  * Validación post-limpieza confirmada con **0 inconsistencias aritméticas** ($\text{Total Spent} = \text{Quantity} \times \text{Price Per Unit}$).
+* **Próximo paso:** Desarrollar el análisis exploratorio de negocio en `03_dirty_cafe_analisis.sql` (ingresos por producto, estacionalidad mensual, métodos de pago y canales de venta).
+---
 ### Día 04 — Lunes, 7 de diciembre de 2026
 * **Python (*Fundamentos de Python 1*):** Continuación del módulo en Cisco Networking Academy con práctica activa en entorno local.
 * **Proyecto 02 (*Dirty Cafe Sales* — SQLite / DBeaver):**
