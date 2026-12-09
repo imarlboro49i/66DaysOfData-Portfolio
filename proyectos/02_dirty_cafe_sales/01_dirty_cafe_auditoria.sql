@@ -33,7 +33,7 @@ SELECT
 	COALESCE(TRIM(dcs."Transaction Date"  ), 'NULL_REAL') AS date,
 	COUNT(*) AS total_filas
 FROM dirty_cafe_sales dcs 
-GROUP BY date  
+GROUP BY date
 ORDER BY total_filas DESC;
 
 --Auditoria columnas numericas

@@ -2,6 +2,14 @@
 
 Registro conciso de ejecución diaria, entregables técnicos y hallazgos de negocio.
 
+### Día 06 — Miércoles, 9 de diciembre de 2026
+* **Python (*Fundamentos de Python 1*):** Continuación del currículo en Cisco Networking Academy con resolución de ejercicios prácticos en entorno local.
+* **Proyecto 02 (*Dirty Cafe Sales* — SQLite / DBeaver) — Cierre de Proyecto:**
+  * Ejecución y documentación completa del análisis exploratorio de negocio en `03_dirty_cafe_analisis.sql` (KPIs globales, rentabilidad por producto, canales de venta, métodos de pago, estacionalidad mensual/semanal y ranking por canal con `RANK()`).
+  * Síntesis de métricas clave: **$89,096.00** en ingresos totales sobre `9,977` transacciones válidas (`30,170` unidades; ticket promedio de **$8.93**), identificando a **Salad** (**21.43 %** de ingresos), **Sandwich** (**15.39 %**) y **Smoothie** (**14.98 %**) como motores de facturación frente a **Coffee** como líder en volumen físico (`3,904` unidades).
+  * Redacción y publicación del informe ejecutivo del proyecto en `proyectos/02_dirty_cafe_sales/README.md`.
+* **Próximo paso:** Definir e iniciar el **Proyecto 03** del portafolio de datos.
+---
 ### Día 05 — Martes, 8 de diciembre de 2026
 * **Python (*Fundamentos de Python 1*):** Avance en los ejercicios prácticos de sintaxis, tipos de datos y lógica básica dentro del entorno local.
 * **Proyecto 02 (*Dirty Cafe Sales* — SQLite / DBeaver):**
